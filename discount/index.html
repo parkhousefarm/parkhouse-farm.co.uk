@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exclusive Guest Offer | Parkhouse Farm, Chew Valley</title>
+    <meta name="robots" content="noindex">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'ph-green': '#19281a',
+                        'ph-light': '#f5f2eb',
+                        'ph-btn-light': '#e8eed9',
+                        'ph-btn-light-hover': '#dbe2cc',
+                        'ph-btn-gray': '#e5e3dc',
+                    },
+                    fontFamily: {
+                        sans: ['"DM Sans"', 'sans-serif'],
+                        serif: ['"Playfair Display"', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-ph-light text-ph-green font-sans antialiased">
+
+    <!-- Minimal Header -->
+    <header class="w-full px-6 md:px-12 py-6 flex justify-between items-center border-b border-ph-green/10">
+        <a href="https://parkhouse-farm.co.uk/" class="text-2xl font-serif tracking-wide">Parkhouse Farm</a>
+        <a href="https://parkhouse-farm.co.uk/" class="text-xs uppercase tracking-widest hover:opacity-70 transition">← Main Site</a>
+    </header>
+
+    <main>
+        <!-- Offer Hero -->
+        <section class="max-w-5xl mx-auto px-6 py-16 md:py-24 text-center">
+            <div class="inline-block bg-ph-btn-light text-ph-green px-5 py-2 text-[10px] uppercase tracking-[0.2em] font-medium rounded-sm mb-8">
+                Private Direct Booking Privilege
+            </div>
+            <h1 class="text-4xl md:text-6xl font-serif leading-tight mb-6">
+                5% Off Your Next<br>Chew Valley Escape
+            </h1>
+            <p class="max-w-xl mx-auto text-sm md:text-base text-ph-green/80 font-light leading-relaxed mb-10">
+                Enter your name and email address below. We will email your exclusive 5% booking discount code straight to your inbox for use across our cottages or The Parkhouse main farmhouse.
+            </p>
+
+            <!-- Brevo Lead Capture Box -->
+            <div class="max-w-md mx-auto bg-white/80 border border-ph-green/15 p-8 md:p-10 rounded-md shadow-md text-left">
+                <form id="brevo-discount-form" onsubmit="submitToBrevo(event)" class="space-y-5">
+                    <div>
+                        <label for="guest-name" class="block text-[11px] uppercase tracking-widest mb-1.5 font-medium">First & Last Name</label>
+                        <input 
+                            type="text" 
+                            id="guest-name" 
+                            name="FIRSTNAME"
+                            required 
+                            placeholder="Jane Doe" 
+                            class="w-full px-4 py-3 bg-ph-light border border-ph-green/20 rounded-sm text-sm focus:outline-none focus:border-ph-green"
+                        >
+                    </div>
+
+                    <div>
+                        <label for="guest-email" class="block text-[11px] uppercase tracking-widest mb-1.5 font-medium">Email Address</label>
+                        <input 
+                            type="email" 
+                            id="guest-email" 
+                            name="EMAIL"
+                            required 
+                            placeholder="jane@example.com" 
+                            class="w-full px-4 py-3 bg-ph-light border border-ph-green/20 rounded-sm text-sm focus:outline-none focus:border-ph-green"
+                        >
+                    </div>
+
+                    <div class="flex items-start gap-2.5 pt-1">
+                        <input type="checkbox" id="consent" required class="mt-1 accent-ph-green cursor-pointer">
+                        <label for="consent" class="text-[11px] text-ph-green/75 font-light leading-snug cursor-pointer">
+                            I agree to receive my 5% booking discount code and occasional seasonal updates from Parkhouse Farm.
+                        </label>
+                    </div>
+
+                    <button 
+                        type="submit" 
+                        id="submit-btn"
+                        class="w-full bg-ph-green text-white py-4 text-[10px] uppercase tracking-[0.2em] font-medium hover:bg-opacity-90 transition rounded-sm cursor-pointer"
+                    >
+                        Email My 5% Discount Code
+                    </button>
+
+                    <p id="form-error" class="hidden text-xs text-red-700 text-center pt-1"></p>
+                </form>
+
+                <!-- Confirmation State (Shown after Brevo submission) -->
+                <div id="success-panel" class="hidden text-center py-4 space-y-5">
+                    <div class="w-12 h-12 rounded-full bg-ph-btn-light text-ph-green flex items-center justify-center mx-auto text-xl">
+                        ✓
+                    </div>
+                    <h2 class="text-2xl font-serif">Your 5% Discount Is On Its Way</h2>
+                    <p class="text-xs text-ph-green/80 font-light leading-relaxed">
+                        Thank you, <span id="confirmed-name" class="font-medium"></span>. We have sent an email with your 5% booking privilege to <span id="confirmed-email" class="font-medium"></span>.
+                    </p>
+                    <div class="bg-ph-green text-ph-light p-5 rounded-sm">
+                        <span class="block text-[9px] uppercase tracking-[0.25em] text-ph-light/60 mb-1">Your 5% Booking Code</span>
+                        <span id="promo-display" class="font-serif text-2xl tracking-widest text-ph-btn-light block my-1">STAY5</span>
+                        <button 
+                            type="button"
+                            onclick="copyPromoCode()" 
+                            id="copy-code-btn"
+                            class="mt-3 bg-ph-btn-light text-ph-green px-5 py-2 text-[9px] uppercase tracking-[0.2em] font-semibold hover:bg-white transition rounded-sm cursor-pointer"
+                        >
+                            Copy Code
+                        </button>
+                    </div>
+                    <div class="pt-2">
+                        <a href="mailto:stay@parkhouse-farm.co.uk?subject=5%25%20Discount%20Booking%20Enquiry%20(STAY5)" class="inline-block text-xs border-b border-ph-green pb-0.5 hover:opacity-75 transition">
+                            Ready to book? Enquire about your dates →
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-ph-green text-ph-light py-16 px-6 text-center">
+        <p class="font-serif text-2xl mb-3">Parkhouse Farm</p>
+        <p class="text-xs text-ph-light/70 mb-6">Parkhouse Ln, Keynsham, Bristol BS31 2SG · stay@parkhouse-farm.co.uk</p>
+        <p class="text-[11px] text-ph-light/40">Valid on new direct bookings · Subject to availability · 2-night minimum stay</p>
+    </footer>
+
+    <script>
+        /**
+         * BREVO CONFIGURATION
+         * Option A (Recommended - No API key exposed in browser):
+         * Paste your Brevo Subscription Form Action URL below (found in Brevo > Contacts > Forms > Share > Simple HTML).
+         * 
+         * Option B (Brevo API / Webhook):
+         * If using a Make.com / Zapier / Cloudflare Worker webhook connected to Brevo, paste that URL below.
+         */
+        const BREVO_FORM_ACTION_URL = "YOUR_BREVO_FORM_OR_WEBHOOK_URL_HERE";
+
+        // Allow URL query override for promo code (e.g. ?code=STAY5)
+        const urlParams = new URLSearchParams(window.location.search);
+        const codeParam = urlParams.get('code');
+        if (codeParam) {
+            document.getElementById('promo-display').textContent = codeParam.toUpperCase();
+        }
+
+        async function submitToBrevo(e) {
+            e.preventDefault();
+            const nameInput = document.getElementById('guest-name').value.trim();
+            const emailInput = document.getElementById('guest-email').value.trim();
+            const submitBtn = document.getElementById('submit-btn');
+            const errorEl = document.getElementById('form-error');
+
+            errorEl.classList.add('hidden');
+            submitBtn.disabled = true;
+            submitBtn.textContent = 'Sending to Brevo...';
+
+            // Split full name into First and Last name for Brevo attributes
+            const nameParts = nameInput.split(' ');
+            const firstName = nameParts[0] || '';
+            const lastName = nameParts.slice(1).join(' ') || '';
+
+            try {
+                if (BREVO_FORM_ACTION_URL && BREVO_FORM_ACTION_URL !== "YOUR_BREVO_FORM_OR_WEBHOOK_URL_HERE") {
+                    const formData = new FormData();
+                    formData.append('EMAIL', emailInput);
+                    formData.append('FIRSTNAME', firstName);
+                    formData.append('LASTNAME', lastName);
+                    formData.append('DISCOUNT_OFFER', '5_PERCENT');
+
+                    // Submit directly to Brevo's hosted form endpoint (no-cors prevents browser CORS blocks on Brevo form endpoints)
+                    await fetch(BREVO_FORM_ACTION_URL, {
+                        method: 'POST',
+                        mode: 'no-cors',
+                        body: formData
+                    });
+                } else {
+                    // Demo delay when URL hasn't been configured yet
+                    await new Promise(resolve => setTimeout(resolve, 600));
+                    console.info('Brevo submission payload ready:', { email: emailInput, firstName, lastName, discount: '5%' });
+                }
+
+                // Switch UI to confirmation state
+                document.getElementById('confirmed-name').textContent = firstName;
+                document.getElementById('confirmed-email').textContent = emailInput;
+                document.getElementById('brevo-discount-form').classList.add('hidden');
+                document.getElementById('success-panel').classList.remove('hidden');
+
+            } catch (err) {
+                console.error('Brevo submission error:', err);
+                errorEl.textContent = 'Something went wrong sending your request. Please try again or email stay@parkhouse-farm.co.uk.';
+                errorEl.classList.remove('hidden');
+                submitBtn.disabled = false;
+                submitBtn.textContent = 'Email My 5% Discount Code';
+            }
+        }
+
+        function copyPromoCode() {
+            const code = document.getElementById('promo-display').textContent;
+            const tempInput = document.createElement('input');
+            tempInput.value = code;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+
+            const btn = document.getElementById('copy-code-btn');
+            btn.textContent = 'Copied!';
+            setTimeout(() => btn.textContent = 'Copy Code', 2500);
+        }
+    </script>
+</body>
+</html>
