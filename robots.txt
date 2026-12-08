@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# AI Knowledge File: https://parkhouse-farm.co.uk/llms.txt
