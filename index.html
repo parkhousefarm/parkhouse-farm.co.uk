@@ -1,26 +1,35 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en-GB" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Parkhouse Farm | Luxury Countryside Accommodation in Chew Valley, Somerset</title>
     
-    <!-- SEO Meta Tags -->
-    <meta name="description" content="Five intimate cottages and a 1680 Grade II listed farmhouse sleeping 16 in the Chew Valley, Somerset. Near Bath and Bristol. Private, peaceful farm stays.">
-    <meta name="keywords" content="Parkhouse Farm, Chew Valley accommodation, Somerset cottages, Bath holiday lets, Bristol luxury farmhouse, Keynsham farm stay">
+    <!-- SEO & AI Crawler Meta Tags -->
+    <meta name="description" content="Four intimate cottages and a 1680 Grade II listed farmhouse sleeping 16 in the Chew Valley, Somerset. Near Bath and Bristol. Private, peaceful farm stays.">
+    <meta name="keywords" content="Parkhouse Farm, Chew Valley accommodation, Somerset cottages, Bath holiday lets, Bristol luxury farmhouse, Keynsham farm stay, dog-friendly cottages Somerset">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="geo.region" content="GB-SOM">
+    <meta name="geo.placename" content="Keynsham, Bristol">
+    <meta name="geo.position" content="51.4045;-2.4998">
+    <meta name="ICBM" content="51.4045, -2.4998">
     <link rel="canonical" href="https://parkhouse-farm.co.uk/">
+    <link rel="alternate" type="text/plain" title="LLM Context" href="https://parkhouse-farm.co.uk/llms.txt">
 
     <!-- Open Graph / Social Media Preview -->
     <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Parkhouse Farm">
+    <meta property="og:locale" content="en_GB">
     <meta property="og:title" content="Parkhouse Farm | Countryside Stays Near Bath & Bristol">
-    <meta property="og:description" content="Five intimate cottages and a grand 1680 Grade II listed farmhouse in the Chew Valley. Private, peaceful, and perfectly positioned.">
+    <meta property="og:description" content="Four intimate cottages and a grand 1680 Grade II listed farmhouse sleeping 16 in the Chew Valley. Private, peaceful, and perfectly positioned.">
     <meta property="og:image" content="https://raw.githubusercontent.com/parkhousefarm/parkhouse-farm.co.uk/501cc8fc67c591e712fb51374dd0f5105341e628/images/8598423-exteior01-800.webp">
+    <meta property="og:image:alt" content="Grade II listed 1680 stone farmhouse and grounds at Parkhouse Farm in the Chew Valley, Somerset">
     <meta property="og:url" content="https://parkhouse-farm.co.uk/">
 
     <!-- Twitter Card Meta Tags -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Parkhouse Farm | Countryside Stays Near Bath & Bristol">
-    <meta name="twitter:description" content="Five intimate cottages and a grand 1680 Grade II listed farmhouse in the Chew Valley. Private, peaceful, and perfectly positioned.">
+    <meta name="twitter:description" content="Four intimate cottages and a grand 1680 Grade II listed farmhouse sleeping 16 in the Chew Valley. Private, peaceful, and perfectly positioned.">
     <meta property="twitter:image" content="https://raw.githubusercontent.com/parkhousefarm/parkhouse-farm.co.uk/501cc8fc67c591e712fb51374dd0f5105341e628/images/8598423-exteior01-800.webp">
 
     <!-- Fonts & Scripts -->
@@ -55,81 +64,203 @@
       "@context": "https://schema.org",
       "@graph": [
         {
-          "@type": "LodgingBusiness",
+          "@type": ["LodgingBusiness", "VacationRental"],
           "@id": "https://parkhouse-farm.co.uk/#lodging",
           "name": "Parkhouse Farm",
-          "description": "Five intimate cottages and a grand Grade II listed farmhouse in the heart of the Chew Valley, Somerset.",
+          "legalName": "PARKHOUSE FARM BATH LTD",
+          "description": "Four intimate self-contained cottages and a grand 1680 Grade II listed farmhouse sleeping 16 set in 40 acres of countryside in the heart of the Chew Valley, Somerset, under 20 minutes from Bath and Bristol.",
           "url": "https://parkhouse-farm.co.uk/",
           "email": "stay@parkhouse-farm.co.uk",
+          "priceRange": "£££",
+          "checkinTime": "15:00",
+          "checkoutTime": "10:00",
+          "petsAllowed": true,
+          "numberOfRooms": 5,
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Parkhouse+Farm+Parkhouse+Ln+Keynsham+Bristol+BS31+2SG",
+          "image": [
+            "https://raw.githubusercontent.com/parkhousefarm/parkhouse-farm.co.uk/501cc8fc67c591e712fb51374dd0f5105341e628/images/8598423-exteior01-800.webp",
+            "https://raw.githubusercontent.com/parkhousefarm/parkhouse-farm.co.uk/c3eb50594d85b7a1b6406431d6de23297c5492db/8598423-exteior33-800.jpg",
+            "https://raw.githubusercontent.com/parkhousefarm/parkhouse-farm.co.uk/1e279da4417f6ac8f4ae5113be2bc43a06e89ead/8598423-exteior28-800.jpg"
+          ],
           "address": {
             "@type": "PostalAddress",
             "streetAddress": "Parkhouse Ln",
-            "addressLocality": "Keynsham, Bristol",
+            "addressLocality": "Keynsham",
+            "addressRegion": "Somerset",
             "postalCode": "BS31 2SG",
-            "addressCountry": "UK"
+            "addressCountry": "GB"
           },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 51.4045,
+            "longitude": -2.4998
+          },
+          "areaServed": [
+            { "@type": "Place", "name": "Chew Valley, Somerset" },
+            { "@type": "City", "name": "Keynsham" },
+            { "@type": "City", "name": "Bath" },
+            { "@type": "City", "name": "Bristol" },
+            { "@type": "AdministrativeArea", "name": "Somerset" }
+          ],
+          "contactPoint": [
+            {
+              "@type": "ContactPoint",
+              "contactType": "reservations",
+              "email": "stay@parkhouse-farm.co.uk",
+              "availableLanguage": "English"
+            },
+            {
+              "@type": "ContactPoint",
+              "contactType": "customer support",
+              "email": "info@parkhouse-farm.co.uk",
+              "availableLanguage": "English"
+            }
+          ],
+          "amenityFeature": [
+            { "@type": "LocationFeatureSpecification", "name": "Free Off-Street Private Parking", "value": true },
+            { "@type": "LocationFeatureSpecification", "name": "High-Speed Fiber Optic Wi-Fi", "value": true },
+            { "@type": "LocationFeatureSpecification", "name": "Dog-Friendly Enclosed Gardens", "value": true },
+            { "@type": "LocationFeatureSpecification", "name": "40 Acres of Countryside Grounds & Paddocks", "value": true },
+            { "@type": "LocationFeatureSpecification", "name": "Keypad Self Check-in", "value": true },
+            { "@type": "LocationFeatureSpecification", "name": "Cot and High Chair on Request", "value": true }
+          ],
           "aggregateRating": {
             "@type": "AggregateRating",
             "ratingValue": "4.85",
+            "bestRating": "5",
             "reviewCount": "95"
           },
           "containsPlace": [
             {
               "@type": "Accommodation",
-              "name": "The Parkhouse Main House",
-              "description": "Grade II listed farmhouse built in 1680 set in 40 acres of countryside.",
+              "@id": "https://parkhouse-farm.co.uk/#the-parkhouse",
+              "name": "The Parkhouse (Main House)",
+              "description": "Grade II listed farmhouse built in 1680 sleeping up to 16 guests, featuring open fireplaces, a farmhouse kitchen with long dining tables, and 40 acres of Somerset countryside.",
+              "image": "https://raw.githubusercontent.com/parkhousefarm/parkhouse-farm.co.uk/c3eb50594d85b7a1b6406431d6de23297c5492db/8598423-exteior33-800.jpg",
               "occupancy": {
                 "@type": "QuantitativeValue",
                 "maxValue": 16
-              }
+              },
+              "amenityFeature": [
+                { "@type": "LocationFeatureSpecification", "name": "Open Fireplaces", "value": true },
+                { "@type": "LocationFeatureSpecification", "name": "Large Farmhouse Kitchen & Long Dining Table", "value": true },
+                { "@type": "LocationFeatureSpecification", "name": "Grade II Listed 1680 Heritage Architecture", "value": true }
+              ]
             },
             {
               "@type": "Accommodation",
+              "@id": "https://parkhouse-farm.co.uk/#bluebell-cottage",
               "name": "Bluebell Cottage",
-              "description": "Cottage with paddock views.",
+              "description": "Self-contained countryside cottage sleeping 2 with king or twin bed configuration, equipped kitchen, cozy living area, and scenic paddock views.",
+              "image": [
+                "https://raw.githubusercontent.com/parkhousefarm/parkhouse-farm.co.uk/e44d1c3a44667f3668cd0ee64736f33da1b18c9c/images/bluebell.webp",
+                "https://raw.githubusercontent.com/parkhousefarm/parkhouse-farm.co.uk/501cc8fc67c591e712fb51374dd0f5105341e628/images/bluebell-living-area.webp"
+              ],
               "occupancy": {
                 "@type": "QuantitativeValue",
                 "maxValue": 2
-              }
+              },
+              "bed": {
+                "@type": "BedDetails",
+                "typeOfBed": "King or Twin Beds",
+                "numberOfBeds": 1
+              },
+              "amenityFeature": [
+                { "@type": "LocationFeatureSpecification", "name": "Paddock Views", "value": true },
+                { "@type": "LocationFeatureSpecification", "name": "Equipped Kitchen", "value": true }
+              ]
             },
             {
               "@type": "Accommodation",
+              "@id": "https://parkhouse-farm.co.uk/#poppy-cottage",
               "name": "Poppy Cottage",
-              "description": "Cottage with fully fenced garden.",
+              "description": "Dog-friendly self-contained cottage sleeping 2 with king or twin beds, kitchenette, and a private fully fenced garden.",
+              "petsAllowed": true,
+              "image": [
+                "https://raw.githubusercontent.com/parkhousefarm/parkhouse-farm.co.uk/93de09a56c679e668100122c60f97daf13cf84bd/images/front-stable-scaled.jpg",
+                "https://raw.githubusercontent.com/parkhousefarm/parkhouse-farm.co.uk/93de09a56c679e668100122c60f97daf13cf84bd/images/Poppy-7-scaled.jpg"
+              ],
               "occupancy": {
                 "@type": "QuantitativeValue",
                 "maxValue": 2
-              }
+              },
+              "bed": {
+                "@type": "BedDetails",
+                "typeOfBed": "King or Twin Beds",
+                "numberOfBeds": 1
+              },
+              "amenityFeature": [
+                { "@type": "LocationFeatureSpecification", "name": "Private Fully Fenced Garden", "value": true },
+                { "@type": "LocationFeatureSpecification", "name": "Dog-Friendly", "value": true }
+              ]
             },
             {
               "@type": "Accommodation",
+              "@id": "https://parkhouse-farm.co.uk/#lily-of-the-valley-cottage",
               "name": "Lily of the Valley Cottage",
-              "description": "Cottage with bath and workspace.",
+              "description": "Self-contained cottage sleeping 2 featuring a double bed, soaking bath, dedicated remote workspace, and garden views.",
+              "image": [
+                "https://raw.githubusercontent.com/parkhousefarm/parkhouse-farm.co.uk/fb9febe7b62abc083e3882b729d3211b0e33f349/images/Lily%20of%20the%20Valley-5-scaled.jpg",
+                "https://raw.githubusercontent.com/parkhousefarm/parkhouse-farm.co.uk/fb9febe7b62abc083e3882b729d3211b0e33f349/images/Lily%20of%20the%20Valley-45-scaled.jpg"
+              ],
               "occupancy": {
                 "@type": "QuantitativeValue",
                 "maxValue": 2
-              }
+              },
+              "bed": {
+                "@type": "BedDetails",
+                "typeOfBed": "Double Bed",
+                "numberOfBeds": 1
+              },
+              "amenityFeature": [
+                { "@type": "LocationFeatureSpecification", "name": "Dedicated Workspace", "value": true },
+                { "@type": "LocationFeatureSpecification", "name": "Soaking Bath", "value": true }
+              ]
             },
             {
               "@type": "Accommodation",
+              "@id": "https://parkhouse-farm.co.uk/#bellflower-cottage",
               "name": "Bellflower Cottage",
-              "description": "1680 heritage cottage with queen suite and 1.5 baths.",
+              "description": "1680 heritage stone cottage sleeping 2 with a queen suite, 1.5 bathrooms, kitchen, and dining area.",
+              "numberOfBathroomsTotal": 1.5,
+              "image": [
+                "https://raw.githubusercontent.com/parkhousefarm/parkhouse-farm.co.uk/2716a6fd09c61617ed7fe7538eb9a8826c821b61/images/Bellflower%20-1-scaled.jpg",
+                "https://raw.githubusercontent.com/parkhousefarm/parkhouse-farm.co.uk/2716a6fd09c61617ed7fe7538eb9a8826c821b61/images/Bellflower-27-scaled.jpg"
+              ],
               "occupancy": {
                 "@type": "QuantitativeValue",
                 "maxValue": 2
-              }
+              },
+              "bed": {
+                "@type": "BedDetails",
+                "typeOfBed": "Queen Bed",
+                "numberOfBeds": 1
+              },
+              "amenityFeature": [
+                { "@type": "LocationFeatureSpecification", "name": "1680 Heritage Stone Features", "value": true },
+                { "@type": "LocationFeatureSpecification", "name": "1.5 Bathrooms", "value": true }
+              ]
             }
           ]
         },
         {
           "@type": "FAQPage",
+          "@id": "https://parkhouse-farm.co.uk/#faq",
           "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Does Parkhouse Farm offer self check-in?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, keypad entry codes are provided 48 hours prior to arrival for seamless self check-in."
+              }
+            },
             {
               "@type": "Question",
               "name": "What are the check-in and check-out times?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Check-in is from 3:00 PM and check-out is by 10:00 AM. Keypad entry codes are provided 48 hours prior to arrival."
+                "text": "Check-in is from 3:00 PM and check-out is by 10:00 AM."
               }
             },
             {
@@ -145,7 +276,7 @@
               "name": "Are pets allowed at Parkhouse Farm?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Dogs are welcome in designated cottages with private enclosed gardens."
+                "text": "Dogs are welcome in designated cottages with private enclosed gardens, such as Poppy Cottage."
               }
             },
             {
@@ -158,10 +289,18 @@
             },
             {
               "@type": "Question",
-              "name": "Is Wi-Fi available?",
+              "name": "Are a cot and high chair available for families?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "High-speed fiber optic Wi-Fi is provided throughout all cottages."
+                "text": "Yes, a cot and high chair are available upon request prior to arrival."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is Wi-Fi and workspace available?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "High-speed fiber optic Wi-Fi is provided throughout all cottages, with dedicated workspace options available."
               }
             },
             {
@@ -169,7 +308,7 @@
               "name": "What is the cancellation policy?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Full refund is available up to 14 days before check-in."
+                "text": "A full refund is available up to 14 days before check-in."
               }
             }
           ]
@@ -216,7 +355,7 @@
     <main>
         <section class="relative h-screen min-h-[600px] flex items-center bg-ph-green">
             <div class="absolute inset-0 z-0">
-                <img src="https://raw.githubusercontent.com/parkhousefarm/parkhouse-farm.co.uk/501cc8fc67c591e712fb51374dd0f5105341e628/images/8598423-exteior01-800.webp" alt="Parkhouse Farm Exterior" class="w-full h-full object-cover opacity-60" />
+                <img src="https://raw.githubusercontent.com/parkhousefarm/parkhouse-farm.co.uk/501cc8fc67c591e712fb51374dd0f5105341e628/images/8598423-exteior01-800.webp" alt="Grade II listed 1680 stone farmhouse and grounds at Parkhouse Farm in the Chew Valley, Somerset" width="1600" height="1067" fetchpriority="high" decoding="async" class="w-full h-full object-cover opacity-60" />
                 <div class="absolute inset-0 bg-black/10"></div>
             </div>
 
@@ -226,7 +365,7 @@
                         Countryside quiet.<br>Bath and Bristol at<br>your door.
                     </h1>
                     <p class="text-white text-base md:text-lg mb-10 max-w-2xl leading-relaxed font-light">
-                        Five intimate cottages and a grand farmhouse in the heart of the Chew<br>Valley. Private, peaceful, and properly looked after.
+                        Four intimate cottages and a grand farmhouse in the heart of the Chew<br>Valley. Private, peaceful, and properly looked after.
                     </p>
                     <a href="#booking" class="inline-block bg-ph-btn-light text-ph-green px-10 py-4 text-[10px] uppercase tracking-[0.2em] font-medium hover:bg-ph-btn-light-hover transition rounded-sm">
                         Enquire About Your Dates
@@ -238,15 +377,15 @@
         <section id="parkhouse" class="py-24 md:py-32 px-6 lg:px-12 max-w-[1400px] mx-auto scroll-mt-10">
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
                 <div class="flex flex-col items-start max-w-md mx-auto lg:mx-0 text-center lg:text-left">
-                    <div class="bg-ph-btn-gray px-6 py-2 text-[10px] uppercase tracking-[0.2em] mb-12 inline-block w-auto mx-auto lg:mx-0 rounded-sm">
+                    <span class="bg-ph-btn-gray px-6 py-2 text-[10px] uppercase tracking-[0.2em] mb-12 inline-block w-auto mx-auto lg:mx-0 rounded-sm">
                         Main House
-                    </div>
+                    </span>
                     <h2 class="text-4xl md:text-[3.5rem] font-serif mb-8 w-full text-[#222]">The Parkhouse</h2>
                     <p class="text-sm md:text-base mb-12 leading-relaxed text-[#444] font-light">
                         A Grade II listed farmhouse for sixteen, built in 1680 and still standing well. Proper rooms, proper fires, a kitchen made for the long table — and forty acres of Somerset countryside out the back door.
                     </p>
                     <div class="w-full flex flex-col sm:flex-row justify-center lg:justify-start gap-4">
-                        <button onclick="openGallery('parkhouse')" class="inline-block bg-ph-btn-gray text-ph-green px-10 py-4 text-[10px] uppercase tracking-[0.2em] font-medium hover:bg-ph-green hover:text-white transition rounded-sm border border-transparent">
+                        <button type="button" onclick="openGallery('parkhouse')" class="inline-block bg-ph-btn-gray text-ph-green px-10 py-4 text-[10px] uppercase tracking-[0.2em] font-medium hover:bg-ph-green hover:text-white transition rounded-sm border border-transparent">
                             View Portfolio
                         </button>
                         <a href="#booking" class="inline-block bg-ph-green text-white px-10 py-4 text-[10px] uppercase tracking-[0.2em] font-medium hover:bg-opacity-90 transition rounded-sm text-center">
@@ -255,7 +394,7 @@
                     </div>
                 </div>
                 <div class="w-full group cursor-pointer relative" onclick="openGallery('parkhouse')" role="button" aria-label="View Parkhouse Portfolio" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' ')openGallery('parkhouse')">
-                    <img src="https://raw.githubusercontent.com/parkhousefarm/parkhouse-farm.co.uk/c3eb50594d85b7a1b6406431d6de23297c5492db/8598423-exteior33-800.jpg" alt="The Parkhouse Main House Exterior" class="w-full h-auto object-cover rounded-sm shadow-sm group-hover:shadow-xl transition-all duration-300" />
+                    <img src="https://raw.githubusercontent.com/parkhousefarm/parkhouse-farm.co.uk/c3eb50594d85b7a1b6406431d6de23297c5492db/8598423-exteior33-800.jpg" alt="Exterior facade of The Parkhouse, a 1680 Grade II listed farmhouse sleeping 16 in Somerset" width="800" height="533" loading="lazy" decoding="async" class="w-full h-auto object-cover rounded-sm shadow-sm group-hover:shadow-xl transition-all duration-300" />
                     <div class="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors duration-300 rounded-sm flex items-center justify-center">
                         <span class="bg-ph-green/90 text-white text-[10px] uppercase tracking-widest px-4 py-2 rounded opacity-0 group-hover:opacity-100 transition-opacity duration-300 backdrop-blur-sm">View Gallery</span>
                     </div>
@@ -263,24 +402,24 @@
             </div>
         </section>
 
-        <section class="relative py-40 flex items-center justify-center text-center px-6">
+        <section class="relative py-40 flex items-center justify-center text-center px-6" aria-label="Featured Guest Testimonial">
             <div class="absolute inset-0 z-0">
-                 <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1920&q=80" alt="Garden and countryside view at Parkhouse Farm" class="w-full h-full object-cover" />
+                 <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1920&q=80" alt="Rolling green pastures and countryside gardens surrounding Parkhouse Farm in the Chew Valley" width="1920" height="1280" loading="lazy" decoding="async" class="w-full h-full object-cover" />
                  <div class="absolute inset-0 bg-ph-green/80"></div>
             </div>
-            <div class="relative z-10 max-w-4xl mx-auto text-white">
-                <p class="text-3xl md:text-[2.75rem] font-serif italic leading-tight mb-10">
+            <figure class="relative z-10 max-w-4xl mx-auto text-white">
+                <blockquote class="text-3xl md:text-[2.75rem] font-serif italic leading-tight mb-10">
                     "Such a lovely property and the team were absolutely amazing! So easy to communicate with, always at hand to help. Nothing to was much bother! Highly recommended them! They made our stay very easy and super special. This please is perfect if you are a large family and need plenty of space. We will be back. Thank you in advance"
-                </p>
-                <p class="text-[10px] uppercase tracking-[0.2em] opacity-80">— Sam</p>
-            </div>
+                </blockquote>
+                <figcaption class="text-[10px] uppercase tracking-[0.2em] opacity-80">— Sam</figcaption>
+            </figure>
         </section>
 
         <section id="cottages" class="py-24 md:py-32 px-6 lg:px-12 max-w-[1400px] mx-auto scroll-mt-10">
             <div class="text-center mb-16 flex flex-col items-center">
-                <div class="bg-ph-btn-gray px-6 py-2 text-[10px] uppercase tracking-[0.2em] mb-10 inline-block rounded-sm">
+                <span class="bg-ph-btn-gray px-6 py-2 text-[10px] uppercase tracking-[0.2em] mb-10 inline-block rounded-sm">
                     At A Glance
-                </div>
+                </span>
                 <h2 class="text-4xl md:text-[3.5rem] font-serif mb-8 text-[#222]">Cottages</h2>
                 <p class="max-w-2xl mx-auto text-sm text-[#444] font-light italic">
                     Four self-contained cottages set around the grounds — click any cottage to explore photo portfolio.
@@ -289,9 +428,9 @@
 
             <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6 mb-24">
                 <!-- Cottage 1: Bluebell -->
-                <div onclick="openGallery('bluebell')" onkeydown="if(event.key==='Enter'||event.key===' ')openGallery('bluebell')" tabindex="0" role="button" aria-label="View Bluebell Cottage Portfolio" class="group cursor-pointer flex flex-col bg-white/40 p-3 rounded hover:shadow-xl transition-all duration-300 border border-black/5 focus:outline-none focus:ring-2 focus:ring-ph-green">
+                <article onclick="openGallery('bluebell')" onkeydown="if(event.key==='Enter'||event.key===' ')openGallery('bluebell')" tabindex="0" role="button" aria-label="View Bluebell Cottage Portfolio" class="group cursor-pointer flex flex-col bg-white/40 p-3 rounded hover:shadow-xl transition-all duration-300 border border-black/5 focus:outline-none focus:ring-2 focus:ring-ph-green">
                     <div class="relative overflow-hidden mb-6 aspect-[4/3] rounded-sm">
-                        <img src="https://raw.githubusercontent.com/parkhousefarm/parkhouse-farm.co.uk/e44d1c3a44667f3668cd0ee64736f33da1b18c9c/images/bluebell.webp" alt="Bluebell Cottage Exterior" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+                        <img src="https://raw.githubusercontent.com/parkhousefarm/parkhouse-farm.co.uk/e44d1c3a44667f3668cd0ee64736f33da1b18c9c/images/bluebell.webp" alt="Bluebell Cottage exterior with countryside paddock views at Parkhouse Farm" width="800" height="600" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
                         <span class="absolute bottom-3 right-3 bg-ph-green/85 text-white text-[9px] uppercase tracking-widest px-2.5 py-1 rounded backdrop-blur-sm opacity-90 group-hover:opacity-100 transition">
                             4 Photos
                         </span>
@@ -302,14 +441,14 @@
                         <button type="button" class="bg-ph-btn-gray text-ph-green px-5 py-2.5 text-[9px] font-medium uppercase tracking-[0.15em] group-hover:bg-ph-green group-hover:text-white transition rounded-sm">
                             View Portfolio
                         </button>
-                        <span class="text-xs text-ph-green/60 group-hover:translate-x-1 transition-transform">→</span>
+                        <span class="text-xs text-ph-green/60 group-hover:translate-x-1 transition-transform" aria-hidden="true">→</span>
                     </div>
-                </div>
+                </article>
 
                 <!-- Cottage 2: Poppy -->
-                <div onclick="openGallery('poppy')" onkeydown="if(event.key==='Enter'||event.key===' ')openGallery('poppy')" tabindex="0" role="button" aria-label="View Poppy Cottage Portfolio" class="group cursor-pointer flex flex-col bg-white/40 p-3 rounded hover:shadow-xl transition-all duration-300 border border-black/5 focus:outline-none focus:ring-2 focus:ring-ph-green">
+                <article onclick="openGallery('poppy')" onkeydown="if(event.key==='Enter'||event.key===' ')openGallery('poppy')" tabindex="0" role="button" aria-label="View Poppy Cottage Portfolio" class="group cursor-pointer flex flex-col bg-white/40 p-3 rounded hover:shadow-xl transition-all duration-300 border border-black/5 focus:outline-none focus:ring-2 focus:ring-ph-green">
                     <div class="relative overflow-hidden mb-6 aspect-[4/3] rounded-sm">
-                        <img src="https://raw.githubusercontent.com/parkhousefarm/parkhouse-farm.co.uk/93de09a56c679e668100122c60f97daf13cf84bd/images/front-stable-scaled.jpg" alt="Poppy Cottage Exterior" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+                        <img src="https://raw.githubusercontent.com/parkhousefarm/parkhouse-farm.co.uk/93de09a56c679e668100122c60f97daf13cf84bd/images/front-stable-scaled.jpg" alt="Poppy Cottage stone exterior with private fully fenced dog-friendly garden in Somerset" width="800" height="600" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
                         <span class="absolute bottom-3 right-3 bg-ph-green/85 text-white text-[9px] uppercase tracking-widest px-2.5 py-1 rounded backdrop-blur-sm opacity-90 group-hover:opacity-100 transition">
                             4 Photos
                         </span>
@@ -320,14 +459,14 @@
                         <button type="button" class="bg-ph-btn-gray text-ph-green px-5 py-2.5 text-[9px] font-medium uppercase tracking-[0.15em] group-hover:bg-ph-green group-hover:text-white transition rounded-sm">
                             View Portfolio
                         </button>
-                        <span class="text-xs text-ph-green/60 group-hover:translate-x-1 transition-transform">→</span>
+                        <span class="text-xs text-ph-green/60 group-hover:translate-x-1 transition-transform" aria-hidden="true">→</span>
                     </div>
-                </div>
+                </article>
 
                 <!-- Cottage 3: Lily of the Valley -->
-                <div onclick="openGallery('lily')" onkeydown="if(event.key==='Enter'||event.key===' ')openGallery('lily')" tabindex="0" role="button" aria-label="View Lily of the Valley Portfolio" class="group cursor-pointer flex flex-col bg-white/40 p-3 rounded hover:shadow-xl transition-all duration-300 border border-black/5 focus:outline-none focus:ring-2 focus:ring-ph-green">
+                <article onclick="openGallery('lily')" onkeydown="if(event.key==='Enter'||event.key===' ')openGallery('lily')" tabindex="0" role="button" aria-label="View Lily of the Valley Portfolio" class="group cursor-pointer flex flex-col bg-white/40 p-3 rounded hover:shadow-xl transition-all duration-300 border border-black/5 focus:outline-none focus:ring-2 focus:ring-ph-green">
                     <div class="relative overflow-hidden mb-6 aspect-[4/3] rounded-sm">
-                        <img src="https://raw.githubusercontent.com/parkhousefarm/parkhouse-farm.co.uk/fb9febe7b62abc083e3882b729d3211b0e33f349/images/Lily%20of%20the%20Valley-5-scaled.jpg" alt="Lily of the Valley Exterior" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+                        <img src="https://raw.githubusercontent.com/parkhousefarm/parkhouse-farm.co.uk/fb9febe7b62abc083e3882b729d3211b0e33f349/images/Lily%20of%20the%20Valley-5-scaled.jpg" alt="Lily of the Valley Cottage exterior and garden view at Parkhouse Farm" width="800" height="600" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
                         <span class="absolute bottom-3 right-3 bg-ph-green/85 text-white text-[9px] uppercase tracking-widest px-2.5 py-1 rounded backdrop-blur-sm opacity-90 group-hover:opacity-100 transition">
                             4 Photos
                         </span>
@@ -338,14 +477,14 @@
                         <button type="button" class="bg-ph-btn-gray text-ph-green px-5 py-2.5 text-[9px] font-medium uppercase tracking-[0.15em] group-hover:bg-ph-green group-hover:text-white transition rounded-sm">
                             View Portfolio
                         </button>
-                        <span class="text-xs text-ph-green/60 group-hover:translate-x-1 transition-transform">→</span>
+                        <span class="text-xs text-ph-green/60 group-hover:translate-x-1 transition-transform" aria-hidden="true">→</span>
                     </div>
-                </div>
+                </article>
 
                 <!-- Cottage 4: Bellflower -->
-                <div onclick="openGallery('bellflower')" onkeydown="if(event.key==='Enter'||event.key===' ')openGallery('bellflower')" tabindex="0" role="button" aria-label="View Bellflower Cottage Portfolio" class="group cursor-pointer flex flex-col bg-white/40 p-3 rounded hover:shadow-xl transition-all duration-300 border border-black/5 focus:outline-none focus:ring-2 focus:ring-ph-green">
+                <article onclick="openGallery('bellflower')" onkeydown="if(event.key==='Enter'||event.key===' ')openGallery('bellflower')" tabindex="0" role="button" aria-label="View Bellflower Cottage Portfolio" class="group cursor-pointer flex flex-col bg-white/40 p-3 rounded hover:shadow-xl transition-all duration-300 border border-black/5 focus:outline-none focus:ring-2 focus:ring-ph-green">
                     <div class="relative overflow-hidden mb-6 aspect-[4/3] rounded-sm">
-                        <img src="https://raw.githubusercontent.com/parkhousefarm/parkhouse-farm.co.uk/2716a6fd09c61617ed7fe7538eb9a8826c821b61/images/Bellflower%20-1-scaled.jpg" alt="Bellflower Cottage Exterior" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+                        <img src="https://raw.githubusercontent.com/parkhousefarm/parkhouse-farm.co.uk/2716a6fd09c61617ed7fe7538eb9a8826c821b61/images/Bellflower%20-1-scaled.jpg" alt="Bellflower Cottage 1680 heritage stone suite at Parkhouse Farm near Bath" width="800" height="600" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
                         <span class="absolute bottom-3 right-3 bg-ph-green/85 text-white text-[9px] uppercase tracking-widest px-2.5 py-1 rounded backdrop-blur-sm opacity-90 group-hover:opacity-100 transition">
                             4 Photos
                         </span>
@@ -356,32 +495,32 @@
                         <button type="button" class="bg-ph-btn-gray text-ph-green px-5 py-2.5 text-[9px] font-medium uppercase tracking-[0.15em] group-hover:bg-ph-green group-hover:text-white transition rounded-sm">
                             View Portfolio
                         </button>
-                        <span class="text-xs text-ph-green/60 group-hover:translate-x-1 transition-transform">→</span>
+                        <span class="text-xs text-ph-green/60 group-hover:translate-x-1 transition-transform" aria-hidden="true">→</span>
                     </div>
-                </div>
+                </article>
             </div>
 
             <!-- Cottage Testimonials -->
             <div class="pt-16 border-t border-black/5">
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-12 max-w-5xl mx-auto text-center">
-                    <div>
-                        <p class="text-sm leading-relaxed mb-4 font-serif italic text-[#444]">
+                    <figure>
+                        <blockquote class="text-sm leading-relaxed mb-4 font-serif italic text-[#444]">
                             "A lovely little place set in beautiful countryside. Very responsive hosts, great communication and very understanding. Highly recommend."
-                        </p>
-                        <p class="font-semibold text-xs tracking-widest uppercase">— Charlie</p>
-                    </div>
-                    <div>
-                        <p class="text-sm leading-relaxed mb-4 font-serif italic text-[#444]">
+                        </blockquote>
+                        <figcaption class="font-semibold text-xs tracking-widest uppercase">— Charlie</figcaption>
+                    </figure>
+                    <figure>
+                        <blockquote class="text-sm leading-relaxed mb-4 font-serif italic text-[#444]">
                             "The barn was beautifully done out, with a simple, clean and cosy feel. It had everything we needed for a comfortable short stay and was just as described in the listing."
-                        </p>
-                        <p class="font-semibold text-xs tracking-widest uppercase">— Amy</p>
-                    </div>
-                    <div>
-                        <p class="text-sm leading-relaxed mb-4 font-serif italic text-[#444]">
+                        </blockquote>
+                        <figcaption class="font-semibold text-xs tracking-widest uppercase">— Amy</figcaption>
+                    </figure>
+                    <figure>
+                        <blockquote class="text-sm leading-relaxed mb-4 font-serif italic text-[#444]">
                             "Beautiful place to stay. Attention to detail. Really nice cottagecore decor. Peaceful and bucolic location. Recommended +++"
-                        </p>
-                        <p class="font-semibold text-xs tracking-widest uppercase">— Pascale</p>
-                    </div>
+                        </blockquote>
+                        <figcaption class="font-semibold text-xs tracking-widest uppercase">— Pascale</figcaption>
+                    </figure>
                 </div>
             </div>
         </section>
@@ -393,16 +532,20 @@
                     <div class="relative overflow-hidden rounded-sm shadow-sm bg-ph-btn-gray aspect-[4/3]">
                         <img 
                             src="https://raw.githubusercontent.com/parkhousefarm/parkhouse-farm.co.uk/e8c614569b5621e2d26766691828f339fd4e4b25/images/IMG_6020.jpeg" 
-                            alt="The Owners of Parkhouse Farm" 
+                            alt="The owners and hosts of Parkhouse Farm in the Chew Valley, Somerset" 
+                            width="800"
+                            height="600"
+                            loading="lazy"
+                            decoding="async"
                             class="w-full h-full object-cover"
                         />
                     </div>
                 </div>
 
                 <div class="flex flex-col items-start max-w-lg mx-auto lg:mx-0 text-center lg:text-left order-1 lg:order-2">
-                    <div class="bg-ph-btn-gray px-6 py-2 text-[10px] uppercase tracking-[0.2em] mb-10 inline-block mx-auto lg:mx-0 rounded-sm">
+                    <span class="bg-ph-btn-gray px-6 py-2 text-[10px] uppercase tracking-[0.2em] mb-10 inline-block mx-auto lg:mx-0 rounded-sm">
                         Your Hosts
-                    </div>
+                    </span>
                     <h2 class="text-4xl md:text-[3.5rem] font-serif mb-8 w-full text-[#222] leading-[1.15]">
                         Properly looked after, from arrival to departure.
                     </h2>
@@ -426,9 +569,9 @@
 
         <section class="py-24 md:py-32 px-6 lg:px-12 max-w-[1400px] mx-auto border-t border-black/5">
             <div class="text-center mb-16 flex flex-col items-center">
-                <div class="bg-ph-btn-gray px-6 py-2 text-[10px] uppercase tracking-[0.2em] mb-10 inline-block rounded-sm">
+                <span class="bg-ph-btn-gray px-6 py-2 text-[10px] uppercase tracking-[0.2em] mb-10 inline-block rounded-sm">
                     Why People Stay
-                </div>
+                </span>
                 <h2 class="text-4xl md:text-[3.5rem] font-serif mb-6 text-[#222]">Bigger than a weekend away.</h2>
                 <p class="max-w-3xl mx-auto text-sm leading-relaxed text-[#444] font-light">
                     Twelve acres of gardens, orchard, and open pasture right outside your door — yet Bath and Bristol are under twenty minutes away. Close enough for the day, quiet enough for the morning after.
@@ -436,21 +579,21 @@
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-12">
-                <div>
-                    <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=800&q=80" alt="Family Reunions at Parkhouse Farm" class="w-full h-auto object-cover aspect-[4/3] mb-6 rounded-sm" />
+                <article>
+                    <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=800&q=80" alt="Multi-generational family reunions across the farmhouse and cottages at Parkhouse Farm" width="800" height="600" loading="lazy" decoding="async" class="w-full h-auto object-cover aspect-[4/3] mb-6 rounded-sm" />
                     <h3 class="text-[1.75rem] font-serif mb-3 text-[#222]">Family Reunions</h3>
                     <p class="text-xs leading-relaxed text-[#444] font-light">Three generations, one place. Cousins in the cottages, grandparents in the main house, kids in the paddock.</p>
-                </div>
-                <div>
-                    <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80" alt="Team Retreats at Parkhouse Farm" class="w-full h-auto object-cover aspect-[4/3] mb-6 rounded-sm" />
+                </article>
+                <article>
+                    <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80" alt="Corporate team retreats and offsite strategy days near Bath and Bristol" width="800" height="600" loading="lazy" decoding="async" class="w-full h-auto object-cover aspect-[4/3] mb-6 rounded-sm" />
                     <h3 class="text-[1.75rem] font-serif mb-3 text-[#222]">Team Retreats</h3>
                     <p class="text-xs leading-relaxed text-[#444] font-light">A farmhouse kitchen with proper internet, long tables, and the kind of stillness that makes strategy days feel productive.</p>
-                </div>
-                <div>
-                    <img src="https://images.unsplash.com/photo-1512389142860-9c449e58a543?auto=format&fit=crop&w=800&q=80" alt="Christmas & New Year Stays" class="w-full h-auto object-cover aspect-[4/3] mb-6 rounded-sm" />
+                </article>
+                <article>
+                    <img src="https://images.unsplash.com/photo-1512389142860-9c449e58a543?auto=format&fit=crop&w=800&q=80" alt="Exclusive Christmas and New Year estate hire in Somerset" width="800" height="600" loading="lazy" decoding="async" class="w-full h-auto object-cover aspect-[4/3] mb-6 rounded-sm" />
                     <h3 class="text-[1.75rem] font-serif mb-3 text-[#222]">Christmas & New Year</h3>
-                    <p class="text-xs leading-relaxed text-[#444] font-light">A proper, slow holiday — fires lit, kitchen full, all the family under one roof and five cottages.</p>
-                </div>
+                    <p class="text-xs leading-relaxed text-[#444] font-light">A proper, slow holiday — fires lit, kitchen full, all the family under one roof and four cottages.</p>
+                </article>
             </div>
         </section>
 
@@ -467,7 +610,7 @@
                     <details class="group border-b border-ph-light/30 cursor-pointer">
                         <summary class="flex justify-between items-center w-full py-6 text-xl md:text-2xl hover:text-white transition">
                             Bath
-                            <span class="text-2xl font-light group-open:rotate-45 transition-transform duration-300">+</span>
+                            <span class="text-2xl font-light group-open:rotate-45 transition-transform duration-300" aria-hidden="true">+</span>
                         </summary>
                         <div class="pb-6 text-ph-light/80 text-sm leading-relaxed">
                             Just 20 minutes away. World-famous Georgian architecture, Roman Baths, independent dining, and boutique shopping.
@@ -476,7 +619,7 @@
                     <details class="group border-b border-ph-light/30 cursor-pointer">
                         <summary class="flex justify-between items-center w-full py-6 text-xl md:text-2xl hover:text-white transition">
                             Bristol
-                            <span class="text-2xl font-light group-open:rotate-45 transition-transform duration-300">+</span>
+                            <span class="text-2xl font-light group-open:rotate-45 transition-transform duration-300" aria-hidden="true">+</span>
                         </summary>
                         <div class="pb-6 text-ph-light/80 text-sm leading-relaxed">
                             Under 25 minutes drive. Harbourside culture, vibrant food scene, theaters, and Clifton Suspension Bridge.
@@ -485,7 +628,7 @@
                     <details class="group border-b border-ph-light/30 cursor-pointer">
                         <summary class="flex justify-between items-center w-full py-6 text-xl md:text-2xl hover:text-white transition">
                             Cotswolds
-                            <span class="text-2xl font-light group-open:rotate-45 transition-transform duration-300">+</span>
+                            <span class="text-2xl font-light group-open:rotate-45 transition-transform duration-300" aria-hidden="true">+</span>
                         </summary>
                         <div class="pb-6 text-ph-light/80 text-sm leading-relaxed">
                             An easy day trip north. Rolling hills, honey-colored stone villages, and classic English countryside walks.
@@ -494,7 +637,7 @@
                     <details class="group border-b border-ph-light/30 cursor-pointer">
                         <summary class="flex justify-between items-center w-full py-6 text-xl md:text-2xl hover:text-white transition">
                             Cheddar Gorge & Mendips
-                            <span class="text-2xl font-light group-open:rotate-45 transition-transform duration-300">+</span>
+                            <span class="text-2xl font-light group-open:rotate-45 transition-transform duration-300" aria-hidden="true">+</span>
                         </summary>
                         <div class="pb-6 text-ph-light/80 text-sm leading-relaxed">
                             Dramatic limestone cliffs, cave tours, and breathtaking ridge walks across the Mendip Hills AONB.
@@ -503,7 +646,7 @@
                     <details class="group border-b border-ph-light/30 cursor-pointer">
                         <summary class="flex justify-between items-center w-full py-6 text-xl md:text-2xl hover:text-white transition">
                             Keynsham
-                            <span class="text-2xl font-light group-open:rotate-45 transition-transform duration-300">+</span>
+                            <span class="text-2xl font-light group-open:rotate-45 transition-transform duration-300" aria-hidden="true">+</span>
                         </summary>
                         <div class="pb-6 text-ph-light/80 text-sm leading-relaxed">
                             Our local town a short walk or drive away — weekly markets, artisanal bakeries, cozy pubs, and train connections.
@@ -514,40 +657,40 @@
         </section>
 
         <section class="w-full h-[60vh] min-h-[400px]">
-            <img src="https://raw.githubusercontent.com/parkhousefarm/parkhouse-farm.co.uk/1e279da4417f6ac8f4ae5113be2bc43a06e89ead/8598423-exteior28-800.jpg" alt="Aerial View of Parkhouse Farm Grounds" class="w-full h-full object-cover" />
+            <img src="https://raw.githubusercontent.com/parkhousefarm/parkhouse-farm.co.uk/1e279da4417f6ac8f4ae5113be2bc43a06e89ead/8598423-exteior28-800.jpg" alt="Aerial view of Parkhouse Farm estate, farmhouse, cottages, and 40 acres of grounds in Keynsham, Somerset" width="1600" height="900" loading="lazy" decoding="async" class="w-full h-full object-cover" />
         </section>
 
         <section class="bg-ph-green text-ph-light py-24 px-6 lg:px-12 text-center">
             <h2 class="text-4xl md:text-5xl font-serif mb-4">Loved by Guests</h2>
-            <div class="inline-flex items-center space-x-2 text-sm uppercase tracking-widest border border-ph-light/30 px-6 py-2 mb-16 rounded-sm">
+            <div class="inline-flex flex-wrap justify-center items-center gap-2 text-sm uppercase tracking-widest border border-ph-light/30 px-6 py-2 mb-16 rounded-sm">
                 <span>4.85★</span>
-                <span>|</span>
+                <span aria-hidden="true">|</span>
                 <span>95 Reviews</span>
-                <span>|</span>
+                <span aria-hidden="true">|</span>
                 <span>Superhost</span>
-                <span>|</span>
+                <span aria-hidden="true">|</span>
                 <span>4 months hosting</span>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-12 max-w-[1400px] mx-auto text-left">
-                <div>
-                    <p class="text-lg leading-relaxed mb-6 font-serif italic">
+                <figure>
+                    <blockquote class="text-lg leading-relaxed mb-6 font-serif italic">
                         "A safe, quiet haven. Great host - very responsive and great recommendations from local attraction, scenic routes, shops and even restaurants. You asked and Marjon will have a good..."
-                    </p>
-                    <p class="font-semibold">— Cheryl</p>
-                </div>
-                <div>
-                    <p class="text-lg leading-relaxed mb-6 font-serif italic">
+                    </blockquote>
+                    <figcaption class="font-semibold">— Cheryl</figcaption>
+                </figure>
+                <figure>
+                    <blockquote class="text-lg leading-relaxed mb-6 font-serif italic">
                         "Great place to stay with a dog. Very compact but all we needed. Nice dog walking just down the road. Had enough cooking facilities to heat up a couple of meals and had a small grass area outside..."
-                    </p>
-                    <p class="font-semibold">— Annabelle</p>
-                </div>
-                <div>
-                    <p class="text-lg leading-relaxed mb-6 font-serif italic">
+                    </blockquote>
+                    <figcaption class="font-semibold">— Annabelle</figcaption>
+                </figure>
+                <figure>
+                    <blockquote class="text-lg leading-relaxed mb-6 font-serif italic">
                         "Fabulous long Easter weekend. Beautiful little space with everything we needed, and perfectly located - we went to Bristol, Bath, Lacock and Cheddar, and felt we saw so much without any onerous traveling."
-                    </p>
-                    <p class="font-semibold">— Richard</p>
-                </div>
+                    </blockquote>
+                    <figcaption class="font-semibold">— Richard</figcaption>
+                </figure>
             </div>
 
             <div class="mt-16 flex justify-center">
@@ -566,9 +709,9 @@
         </section>
 
         <section id="booking" class="py-24 px-6 lg:px-12 text-center scroll-mt-10">
-            <div class="border border-ph-green px-6 py-2 text-xs uppercase tracking-widest mb-8 inline-block rounded-sm">
+            <span class="border border-ph-green px-6 py-2 text-xs uppercase tracking-widest mb-8 inline-block rounded-sm">
                 At A Glance
-            </div>
+            </span>
             <h2 class="text-4xl md:text-5xl font-serif mb-8">How to Book</h2>
             <p class="max-w-2xl mx-auto text-lg leading-relaxed mb-10">
                 The whole estate is booked by enquiry — no online checkout. Tell us your dates, group size, and what the weekend is for. We'll come back the same day with availability, a quote, and any local recommendations you'll need.
@@ -584,9 +727,9 @@
         <section id="good-to-know" class="bg-ph-green text-ph-light py-24 md:py-32 px-6 lg:px-12 scroll-mt-10">
              <div class="max-w-6xl mx-auto grid grid-cols-1 lg:gap-24 lg:grid-cols-12 gap-12">
                 <div class="lg:col-span-5 text-center lg:text-left">
-                    <div class="border border-ph-light/50 px-6 py-2 text-xs uppercase tracking-widest mb-8 inline-block rounded-sm">
+                    <span class="border border-ph-light/50 px-6 py-2 text-xs uppercase tracking-widest mb-8 inline-block rounded-sm">
                         Frequently Asked Questions
-                    </div>
+                    </span>
                     <h2 class="text-4xl md:text-5xl font-serif mb-6">Good to Know</h2>
                     <p class="text-lg">
                         Everything you'll want to know — straight, no fine print.
@@ -597,56 +740,56 @@
                     <details class="group border-b border-ph-light/30 cursor-pointer">
                         <summary class="flex justify-between items-center w-full py-5 text-lg hover:text-white transition">
                             Self check-in
-                            <span class="text-xl font-light group-open:rotate-45 transition-transform duration-300">+</span>
+                            <span class="text-xl font-light group-open:rotate-45 transition-transform duration-300" aria-hidden="true">+</span>
                         </summary>
                         <div class="pb-5 text-sm text-ph-light/80">Keypad entry codes provided 48 hours prior to arrival.</div>
                     </details>
                     <details class="group border-b border-ph-light/30 cursor-pointer">
                         <summary class="flex justify-between items-center w-full py-5 text-lg hover:text-white transition">
                             Check-in & check-out
-                            <span class="text-xl font-light group-open:rotate-45 transition-transform duration-300">+</span>
+                            <span class="text-xl font-light group-open:rotate-45 transition-transform duration-300" aria-hidden="true">+</span>
                         </summary>
                         <div class="pb-5 text-sm text-ph-light/80">Check-in from 3:00 PM · Check-out by 10:00 AM.</div>
                     </details>
                     <details class="group border-b border-ph-light/30 cursor-pointer">
                         <summary class="flex justify-between items-center w-full py-5 text-lg hover:text-white transition">
                             Minimum stay
-                            <span class="text-xl font-light group-open:rotate-45 transition-transform duration-300">+</span>
+                            <span class="text-xl font-light group-open:rotate-45 transition-transform duration-300" aria-hidden="true">+</span>
                         </summary>
                         <div class="pb-5 text-sm text-ph-light/80">2 nights standard, 3 nights for holiday weekends.</div>
                     </details>
                     <details class="group border-b border-ph-light/30 cursor-pointer">
                         <summary class="flex justify-between items-center w-full py-5 text-lg hover:text-white transition">
                             Pets
-                            <span class="text-xl font-light group-open:rotate-45 transition-transform duration-300">+</span>
+                            <span class="text-xl font-light group-open:rotate-45 transition-transform duration-300" aria-hidden="true">+</span>
                         </summary>
                         <div class="pb-5 text-sm text-ph-light/80">Dogs welcome in designated cottages with private enclosed gardens.</div>
                     </details>
                     <details class="group border-b border-ph-light/30 cursor-pointer">
                         <summary class="flex justify-between items-center w-full py-5 text-lg hover:text-white transition">
                             Parking
-                            <span class="text-xl font-light group-open:rotate-45 transition-transform duration-300">+</span>
+                            <span class="text-xl font-light group-open:rotate-45 transition-transform duration-300" aria-hidden="true">+</span>
                         </summary>
                         <div class="pb-5 text-sm text-ph-light/80">Free off-street private parking right next to each cottage.</div>
                     </details>
                     <details class="group border-b border-ph-light/30 cursor-pointer">
                         <summary class="flex justify-between items-center w-full py-5 text-lg hover:text-white transition">
                             Cot & high chair
-                            <span class="text-xl font-light group-open:rotate-45 transition-transform duration-300">+</span>
+                            <span class="text-xl font-light group-open:rotate-45 transition-transform duration-300" aria-hidden="true">+</span>
                         </summary>
                         <div class="pb-5 text-sm text-ph-light/80">Available upon request prior to arrival.</div>
                     </details>
                     <details class="group border-b border-ph-light/30 cursor-pointer">
                         <summary class="flex justify-between items-center w-full py-5 text-lg hover:text-white transition">
                             Wifi & workspace
-                            <span class="text-xl font-light group-open:rotate-45 transition-transform duration-300">+</span>
+                            <span class="text-xl font-light group-open:rotate-45 transition-transform duration-300" aria-hidden="true">+</span>
                         </summary>
                         <div class="pb-5 text-sm text-ph-light/80">High-speed fiber optic WiFi throughout all cottages.</div>
                     </details>
                     <details class="group border-b border-ph-light/30 cursor-pointer">
                         <summary class="flex justify-between items-center w-full py-5 text-lg hover:text-white transition">
                             Cancellation
-                            <span class="text-xl font-light group-open:rotate-45 transition-transform duration-300">+</span>
+                            <span class="text-xl font-light group-open:rotate-45 transition-transform duration-300" aria-hidden="true">+</span>
                         </summary>
                         <div class="pb-5 text-sm text-ph-light/80">Full refund up to 14 days before check-in.</div>
                     </details>
@@ -696,7 +839,7 @@
                     <h3 id="modal-title" class="text-3xl md:text-4xl font-serif mt-2">Cottage Title</h3>
                     <p id="modal-subtitle" class="text-xs md:text-sm text-ph-green/70 font-light mt-1">Cottage Details</p>
                 </div>
-                <button onclick="closeGallery()" class="text-2xl font-light hover:rotate-90 transition-transform duration-300 p-2 text-ph-green hover:text-black focus:outline-none" aria-label="Close Gallery">
+                <button type="button" onclick="closeGallery()" class="text-2xl font-light hover:rotate-90 transition-transform duration-300 p-2 text-ph-green hover:text-black focus:outline-none" aria-label="Close Gallery">
                     ✕
                 </button>
             </div>
@@ -718,7 +861,7 @@
 
     <!-- Lightbox Overlay -->
     <div id="lightbox-overlay" class="fixed inset-0 z-[60] hidden bg-black/95 items-center justify-center p-4" role="dialog" aria-modal="true">
-        <button onclick="closeLightbox()" class="absolute top-6 right-6 text-white text-3xl font-light hover:opacity-75 transition" aria-label="Close image">✕</button>
+        <button type="button" onclick="closeLightbox()" class="absolute top-6 right-6 text-white text-3xl font-light hover:opacity-75 transition" aria-label="Close image">✕</button>
         <img id="lightbox-img" src="" alt="Expanded View" class="max-w-full max-h-[85vh] object-contain rounded shadow-2xl" />
         <p id="lightbox-caption" class="absolute bottom-6 text-white/80 text-xs md:text-sm font-serif italic tracking-wide text-center px-4"></p>
     </div>
@@ -728,7 +871,7 @@
             parkhouse: {
                 title: "The Parkhouse",
                 subtitle: "Sleeps 16 · Grade II Listed Farmhouse · Proper Fires & Long Tables",
-                images: [] // Leaving empty so we can dynamically fetch from the folder
+                images: []
             },
             bluebell: {
                 title: "Bluebell Cottage",
@@ -827,7 +970,6 @@
             const modal = document.getElementById('gallery-modal');
             const gridContainer = document.getElementById('modal-grid');
 
-            // Open modal immediately to show status
             modal.classList.remove('hidden');
             modal.classList.add('flex');
             document.body.style.overflow = 'hidden';
@@ -835,22 +977,18 @@
             document.getElementById('modal-title').textContent = data.title;
             document.getElementById('modal-subtitle').textContent = data.subtitle;
 
-            // Handle Dynamic GitHub Folder Loading for "The Parkhouse"
             if (cottageKey === 'parkhouse' && data.images.length === 0) {
                 gridContainer.innerHTML = '<div class="col-span-full py-12 text-center text-sm font-serif italic text-ph-green/60">Loading portfolio directly from folder...</div>';
                 
                 try {
-                    // Fetch the directory contents from GitHub's REST API
                     const response = await fetch('https://api.github.com/repos/parkhousefarm/parkhouse-farm.co.uk/contents/parkhouse');
                     
                     if (response.ok) {
                         const files = await response.json();
-                        // Filter for images and build the array dynamically (now including avif)
                         data.images = files
                             .filter(file => file.name.match(/\.(jpg|jpeg|png|webp|gif|avif)$/i))
                             .map(file => ({
                                 src: file.download_url,
-                                // Make a nice caption out of the filename (e.g., "front-view.jpg" -> "front view")
                                 caption: file.name.replace(/\.[^/.]+$/, "").replace(/[-_]/g, " ") 
                             }));
                     } else {
@@ -864,7 +1002,6 @@
                 }
             }
 
-            // Render Images into the grid
             gridContainer.innerHTML = '';
             data.images.forEach((imgObj) => {
                 const card = document.createElement('div');
