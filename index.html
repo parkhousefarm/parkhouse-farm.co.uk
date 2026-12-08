@@ -201,9 +201,10 @@
     <header class="absolute top-0 left-0 w-full z-50 px-8 py-6 flex justify-between items-center text-white">
         <a href="#" class="text-2xl font-serif tracking-wide">Parkhouse Farm</a>
         
-        <nav class="hidden md:flex space-x-10 text-xs font-medium tracking-wide ml-12 mr-auto" aria-label="Main Navigation">
+        <nav class="hidden md:flex space-x-8 lg:space-x-10 text-xs font-medium tracking-wide ml-12 mr-auto" aria-label="Main Navigation">
             <a href="#parkhouse" class="hover:opacity-75 transition">Parkhouse</a>
             <a href="#cottages" class="hover:opacity-75 transition">Cottages</a>
+            <a href="#hosts" class="hover:opacity-75 transition">Your Hosts</a>
             <a href="#setting" class="hover:opacity-75 transition">The Setting</a>
             <a href="#good-to-know" class="hover:opacity-75 transition">Good to Know</a>
             <a href="#contact" class="hover:opacity-75 transition">Get in Touch</a>
@@ -385,7 +386,45 @@
             </div>
         </section>
 
-        <section class="py-24 md:py-32 px-6 lg:px-12 max-w-[1400px] mx-auto border-t border-ph-gray/50">
+        <!-- Owners / Hosts Section -->
+        <section id="hosts" class="py-24 md:py-32 px-6 lg:px-12 max-w-[1400px] mx-auto border-t border-black/5 scroll-mt-10">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div class="w-full order-2 lg:order-1">
+                    <div class="relative overflow-hidden rounded-sm shadow-sm bg-ph-btn-gray aspect-[4/3]">
+                        <img 
+                            src="https://raw.githubusercontent.com/parkhousefarm/parkhouse-farm.co.uk/e8c614569b5621e2d26766691828f339fd4e4b25/images/IMG_6020.jpeg" 
+                            alt="The Owners of Parkhouse Farm" 
+                            class="w-full h-full object-cover"
+                        />
+                    </div>
+                </div>
+
+                <div class="flex flex-col items-start max-w-lg mx-auto lg:mx-0 text-center lg:text-left order-1 lg:order-2">
+                    <div class="bg-ph-btn-gray px-6 py-2 text-[10px] uppercase tracking-[0.2em] mb-10 inline-block mx-auto lg:mx-0 rounded-sm">
+                        Your Hosts
+                    </div>
+                    <h2 class="text-4xl md:text-[3.5rem] font-serif mb-8 w-full text-[#222] leading-[1.15]">
+                        Properly looked after, from arrival to departure.
+                    </h2>
+                    <p class="text-sm md:text-base mb-6 leading-relaxed text-[#444] font-light">
+                        Though we don't live on-site, we remain deeply involved in every aspect of Parkhouse Farm. Through daily communication with our property manager and close contact with our dedicated on-site staff, we ensure the farmhouse, the cottages, and the forty acres surrounding them are cared for to the highest standard.
+                    </p>
+                    <p class="text-sm md:text-base mb-10 leading-relaxed text-[#444] font-light">
+                        Whether you are gathering the whole family under one roof or slipping away for a quiet weekend in the Chew Valley, our team is always on hand when you need a local recommendation—and completely out of the way when you just want peace and quiet.
+                    </p>
+                    <div class="w-full flex flex-col sm:flex-row justify-center lg:justify-start gap-4">
+                        <a href="mailto:info@parkhouse-farm.co.uk" class="inline-block bg-ph-green text-white px-10 py-4 text-[10px] uppercase tracking-[0.2em] font-medium hover:bg-opacity-90 transition rounded-sm text-center">
+                            Message the Owners
+                        </a>
+                        <a href="#booking" class="inline-block bg-ph-btn-gray text-ph-green px-10 py-4 text-[10px] uppercase tracking-[0.2em] font-medium hover:bg-ph-green hover:text-white transition rounded-sm text-center">
+                            Enquire About Dates
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-24 md:py-32 px-6 lg:px-12 max-w-[1400px] mx-auto border-t border-black/5">
             <div class="text-center mb-16 flex flex-col items-center">
                 <div class="bg-ph-btn-gray px-6 py-2 text-[10px] uppercase tracking-[0.2em] mb-10 inline-block rounded-sm">
                     Why People Stay
