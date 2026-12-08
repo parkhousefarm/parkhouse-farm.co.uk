@@ -1,41 +1,21 @@
 User-agent: *
-
 Allow: /
-
-
 
 # Allow major AI Search & LLM Crawlers
-
 User-agent: GPTBot
-
 Allow: /
-
-
 
 User-agent: OAI-SearchBot
-
 Allow: /
-
-
 
 User-agent: ClaudeBot
-
 Allow: /
-
-
 
 User-agent: PerplexityBot
-
 Allow: /
-
-
 
 User-agent: Google-Extended
-
 Allow: /
 
-
-
 Sitemap: https://parkhouse-farm.co.uk/sitemap.xml
-
 # AI Knowledge File: https://parkhouse-farm.co.uk/llms.txt
